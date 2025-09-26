@@ -9,7 +9,7 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-  base: '/Password-Manager-SafeKey-/', 
+  base: '/SafeKey/', 
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
